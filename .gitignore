@@ -1,0 +1,38 @@
+# Intel Quartus / ModelSim generated files
+
+# Build artifacts
+db/
+incremental_db/
+output_files/
+*.done
+*.jdi
+*.sof
+*.pof
+*.rbf
+*.sdo
+*.qws
+
+# Report files
+*.rpt
+*.summary
+*.map
+*.fit
+*.sta
+*.pin
+*.sld
+*.asm.rpt
+*.cdf
+*.eda.rpt
+
+# Simulation files
+simulation/
+!simulation/*.do
+simulation/work/
+*.wlf
+transcript
+vsim.wlf
+
+# Other generated files
+c5_pin_model_dump
+cr_ie_info.json
+*.bak
