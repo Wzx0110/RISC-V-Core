@@ -46,7 +46,7 @@
 
 處理器核心的整體架構如下圖所示，展示了三級管線、控制單元、前饋單元以及各主要模組之間的互動。紫色框為危障處理-前饋單元
 
-![Processor Architecture](doc/architecture.png)
+![architecture](doc/architecture.png)
 
 ---
 
@@ -70,10 +70,13 @@
 
 ### 模擬結果展示
 
-下圖展示了一段包含資料危障與控制危障的程式在模擬器中的執行波形，驗證了前饋與刷新機制的正確性。
+下圖展示了的程式在模擬器中的執行波形，驗證了模組的正確性。
 
-![Simulation Waveform](doc/simulation_waveform.png)
+![LED](doc/simulation_waveform/LED.png)
 
+---
+
+![64位元乘法](doc/simulation_waveform/64位元乘法.png)
 ---
 
 ## FPGA 實現
