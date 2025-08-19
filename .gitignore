@@ -16,13 +16,16 @@ output_files/
 *.rpt
 *.summary
 *.map
+*.map.smsg
 *.fit
+*.fit.smsg
 *.sta
 *.pin
 *.sld
 *.asm.rpt
 *.cdf
 *.eda.rpt
+*.htm
 
 # Simulation files
 simulation/
@@ -33,6 +36,7 @@ transcript
 vsim.wlf
 
 # Other generated files
-c5_pin_model_dump
+c5_pin_model_dump.txt
 cr_ie_info.json
+DE0_CV_assignment_defaults.qdf
 *.bak
